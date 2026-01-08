@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>PLAYITA</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            color: white;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .contenedor {
+            display: flex;
+            gap: 40px;
+            background: rgba(0,0,0,0.4);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        .lista {
+            font-size: 1.5em;
+        }
+
+        .lista h2 {
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .reloj {
+            font-size: 1.8em;
+            text-align: center;
+            background: rgba(255,255,255,0.1);
+            padding: 25px;
+            border-radius: 12px;
+            min-width: 280px;
+        }
+
+        .reloj h2 {
+            margin-bottom: 15px;
+        }
+        .foto-playa {
+    margin-top: 15px;
+    width: 180px;   /* tamaño pequeño */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    </style>
+</head>
+<body>
+
+<div class="contenedor">
+
+    <!-- Lista -->
+    <div class="lista">
+    <h2>Cosas que faltan pa la playa </h2>
+    <ul>
+        <li>Trago</li>
+        <li>Parlante</li>
+        <li>Comida</li>
+        <li>Distinguidas damas</li>
+        <li>gaseosas</li>
+        <a target="_blank" href="https://es.pornhub.com/view_video.php?viewkey=692528991d37a"
+    </ul>
+
+    <!-- Foto con los panas -->
+    <img src="playa.png" class="foto-playa" alt="Mis amigos en la playa">
+</div>
+
+    <!-- Contador -->
+    <div class="reloj">
+        <h2>FULL SEXO</h2>
+        <p id="contador">Cargando...</p>
+    </div>
+
+</div>
+
+<script>
+    function actualizarContador() {
+        let ahora = new Date();
+        let año = ahora.getFullYear();
+        let objetivo = new Date(año, 1, 8); // Febrero = 1
+
+        if (ahora > objetivo) {
+            objetivo = new Date(año + 1, 1, 8);
+        }
+
+        let diferencia = objetivo - ahora;
+
+        let dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+        let horas = Math.floor((diferencia / (1000 * 60 * 60)) % 24);
+        let minutos = Math.floor((diferencia / (1000 * 60)) % 60);
+        let segundos = Math.floor((diferencia / 1000) % 60);
+
+        document.getElementById("contador").innerHTML =
+            `${dias} días<br>${horas} horas ${minutos} min ${segundos} seg`;
+    }
+
+    setInterval(actualizarContador, 1000);
+    actualizarContador();
+</script>
+
+</body>
+</html>
